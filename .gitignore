@@ -152,3 +152,5 @@ ipython_config.py
 
 .vscode
 customers-100.csv
+.ruff_cache
+datasets
